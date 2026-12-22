@@ -6,7 +6,7 @@
 
 One plain egg, upgraded by one smart addition that does two jobs: a
 spoonful of chili crisp is both the frying fat and the topping, so the
-edges go shatteringly lacy while the yolk stays glossy and jammy.
+edges go crisp and lacy while the yolk stays glossy and jammy.
 
 `main.py` scores five candidate breakfasts against the published judge
 brief (instant craving, simplicity, flavour punch, one smart addition,

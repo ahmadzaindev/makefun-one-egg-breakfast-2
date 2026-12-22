@@ -21,7 +21,7 @@ SIMPLE = ["one egg", "spoonful", "spoon", "splash", "three minutes",
 CANDIDATES = [
     # one addition doing two jobs: chili crisp is the frying fat AND topping
     ("Fry one egg in a spoonful of chili crisp oil, spooning the "
-     "crunchy chiles over the glossy jammy yolk: shattering lacy "
+     "crunchy chiles over the glossy jammy yolk: crisp lacy "
      "edges, nutty heat, salty crunch - breakfast in three minutes."),
     ("Whisk one egg with a spoon of mayo and scramble it low and slow: "
      "custard-soft, creamy, faintly tangy curds, ready before the "
